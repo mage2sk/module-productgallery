@@ -6,6 +6,8 @@ The module is aimed at merchants who want a different gallery layout on the prod
 
 Product page: [kishansavaliya.com/magento-2-productgallery.html](https://kishansavaliya.com/magento-2-productgallery.html)
 
+Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed or customised, or need other Magento 2 work? [Hire me](https://kishansavaliya.com/hire-me).
+
 ## Features
 
 - Three thumbnail layouts selectable in the admin: "Horizontal Thumbnails (Below Main Image)", "Vertical Thumbnails (Left of Main Image)" and "Grid (All Images Visible)".
