@@ -179,6 +179,10 @@ The module creates no database tables. Values saved under `panth_productgallery/
 - Email: kishansavaliyakb@gmail.com
 - GitHub issues: [github.com/mage2sk/module-productgallery/issues](https://github.com/mage2sk/module-productgallery/issues)
 
+## Community
+
+Join [CTRL + ALT + AI](https://discord.gg/jkpZJfQGYP), a free Discord community to share prompts, compare AI tools, and learn from real experiments with agents and automation.
+
 ## Documentation
 
 See [USER_GUIDE.md](USER_GUIDE.md). It covers installation, verifying the module is active, configuration, gallery layouts, zoom, lightbox and navigation settings, widget usage, theme customization and troubleshooting.
